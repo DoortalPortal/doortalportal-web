@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#071326">
   <meta name="description" content="DoortalPortal is the world of possibilities: imagined worlds and creative concepts from the DoorQuests universe. Created by The Axiom Continuum.">
   <link rel="icon" type="image/svg+xml" href="assets/doorquests-icon.svg">
-  <title>DoortalPortal | The World of Possibilities</title>
+  <link rel="canonical" href="https://doortalportal.com/">
+<title>DoortalPortal | The World of Possibilities</title>
   <style>
     :root {
       color-scheme: dark;
@@ -91,17 +92,134 @@
       .pair { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.explore {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 65px 24px;
+    scroll-margin-top: 100px;
+}
+.explore h2 {
+    text-align: center;
+    color: var(--gold);
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+.explore-intro {
+    text-align: center;
+    color: var(--muted);
+    max-width: 720px;
+    margin: 0 auto 30px;
+    line-height: 1.7;
+}
+.gateway-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+.gateway {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--deep);
+    text-decoration: none;
+}
+.gateway:hover {
+    border-color: var(--gold);
+}
+.gateway img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+.gateway div {
+    padding: 24px;
+}
+.gateway h3 {
+    font-family: Georgia, serif;
+    color: var(--gold);
+    font-size: 1.7rem;
+    margin: 0 0 12px;
+}
+.gateway p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+.gateway span {
+    color: var(--gold);
+}
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+.collection-grid a {
+    padding: 18px;
+    text-decoration: none;
+    color: var(--gold);
+    background: #0b1930;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+}
+.collection-grid a:hover {
+    background: #172844;
+    border-color: var(--gold);
+}
+.knock-panel {
+    text-align: center;
+    margin-top: 50px;
+    padding: 35px 24px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--deep);
+}
+.knock-panel p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+@media (max-width: 850px) {
+    .gateway-grid { grid-template-columns: 1fr; }
+    .collection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 500px) {
+    .collection-grid { grid-template-columns: 1fr; }
+}
+</style>
+<style id="dp-link-behavior">
+.dp-new-tab-icon {
+    display:inline-block;
+    margin-left:.3em;
+    font-size:.85em;
+}
+.dp-new-tab-sr {
+    position:absolute;
+    width:1px;
+    height:1px;
+    padding:0;
+    margin:-1px;
+    overflow:hidden;
+    clip:rect(0,0,0,0);
+    white-space:nowrap;
+    border:0;
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
     <a class="brand" href="./" aria-label="DoortalPortal home">DoortalPortal</a>
     <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="https://doorquests.com/">DoorQuests</a>
-      <a href="mailto:contact@doortalportal.com">Contact</a>
-    </nav>
+    <a href="/">Home</a>
+    <a href="/somedortals/">Somedortals</a>
+    <a href="/knockortals/">Knockortals</a>
+    <a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">DoorQuests<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+</nav>
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
@@ -111,13 +229,82 @@
         <p class="subtitle">The World of Possibilities</p>
         <p class="tagline">Where Imagination Awaits Discovery.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#about">Discover the vision</a>
-          <a class="button secondary" href="https://doorquests.com/">Play at DoorQuests <span aria-hidden="true">&nbsp;↗</span></a>
+          <a class="button primary" href="#explore">Explore the possibilities</a>
+          <a class="button secondary" href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">Play at DoorQuests <span aria-hidden="true">&nbsp;↗</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
         </div>
         <p class="creator">Created by The Axiom Continuum</p>
       </div>
     </section>
-    <section id="about" class="mission" aria-labelledby="mission-title">
+    <section id="explore" class="explore" aria-labelledby="explore-title">
+    <h2 id="explore-title">Explore the Possibilities</h2>
+    <p class="explore-intro">
+        Discover imagined worlds, original concepts and future
+        experiences. These doors represent possibilities,
+        not promises of development.
+    </p>
+    <p style="text-align:center"><a class="button secondary" href="/universortals/">Browse the Hall of Possibilities</a></p>
+<div class="gateway-grid">
+        <a class="gateway" href="/somedortals/" target="_blank" rel="noopener noreferrer">
+            <img src="/assets/pendortals-hero.png"
+                 alt="" loading="lazy">
+            <div>
+                <h3>Somedortals</h3>
+                <p>Some Doors for Someday. Explore six collections
+                of imagination, from unopened journeys to
+                entirely new worlds.</p>
+                <span>Explore Somedortals &rarr;</span>
+            </div>
+        <span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a class="gateway" href="/timeortals/" target="_blank" rel="noopener noreferrer">
+            <img src="/assets/timeortals-hero.png"
+                 alt="" loading="lazy">
+            <div>
+                <h3>Timeortals</h3>
+                <p>Explore possibilities across history, the present,
+                the future and the mysteries of time.</p>
+                <span>Explore Timeortals &rarr;</span>
+            </div>
+        <span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a class="gateway" href="/categortals/" target="_blank" rel="noopener noreferrer">
+            <img src="/assets/categortals-hero.png"
+                 alt="" loading="lazy">
+            <div>
+                <h3>Categortals</h3>
+                <p>Adventure through curiosity. Discover concepts
+                spanning science, culture, the cosmos and more.</p>
+                <span>Explore Categortals &rarr;</span>
+            </div>
+        <span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+    </div>
+    <h2>Discover More Worlds</h2>
+    <div class="collection-grid">
+        <a href="/anglortals/" target="_blank" rel="noopener noreferrer">Anglortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/bitcortals/" target="_blank" rel="noopener noreferrer">Bitcortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/civortals/" target="_blank" rel="noopener noreferrer">Civortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/consequortals/" target="_blank" rel="noopener noreferrer">Consequortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/digiortals/" target="_blank" rel="noopener noreferrer">Digiortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/holidortals/" target="_blank" rel="noopener noreferrer">Holidortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/howortals/" target="_blank" rel="noopener noreferrer">Howortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/impossibortals/" target="_blank" rel="noopener noreferrer">Impossibortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/jobortals/" target="_blank" rel="noopener noreferrer">Jobortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/magiortals/" target="_blank" rel="noopener noreferrer">Magiortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+<a href="/playortals/" target="_blank" rel="noopener noreferrer">Playortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/shadortals/" target="_blank" rel="noopener noreferrer">Shadortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/sherlockortals/" target="_blank" rel="noopener noreferrer">Sherlockortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/suportals/" target="_blank" rel="noopener noreferrer">Suportals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/worldortals/" target="_blank" rel="noopener noreferrer">Worldortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+        <a href="/zoortals/" target="_blank" rel="noopener noreferrer">Zoortals &rarr;<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+    </div>
+    <div class="knock-panel">
+        <h2>Every New Door Begins with a Knock.</h2>
+        <p>What world would you imagine?
+        Share your own Ortal concept with us.</p>
+        <a class="button primary" href="/knockortals/">
+            Suggest an Ortal
+        </a>
+    </div>
+</section>
+<section id="about" class="mission" aria-labelledby="mission-title">
       <h2 id="mission-title">Two worlds. One imagination.</h2>
       <p>DoortalPortal is the home of imagined worlds, proposed experiences, and creative concepts from the universe of DoorQuests. Every possibility is an invitation to imagine, not a promise of future development. Both websites are free to explore.</p>
       <div class="pair">
@@ -128,7 +315,7 @@
         <article class="panel">
           <h3>DoorQuests</h3>
           <p>Completed, playable adventures, mysteries, challenges and games await discovery.</p>
-          <a href="https://doorquests.com/">Explore the world of experiences <span aria-hidden="true">→</span></a>
+          <a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">Explore the world of experiences <span aria-hidden="true">→</span><span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
         </article>
       </div>
       <p class="doctrine">DoorQuests celebrates accomplishments, not promises.<br>DoortalPortal preserves imagination without obligation.</p>
@@ -137,6 +324,6 @@
   <footer>
     <p>© 2026 DoortalPortal. Created by The Axiom Continuum.</p>
     <a href="mailto:contact@doortalportal.com">contact@doortalportal.com</a>
-  </footer>
+  <span class="dp-policy-links"><a href="/privacy.html" target="_blank" rel="noopener noreferrer">Privacy<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a> &middot; <a href="/terms.html" target="_blank" rel="noopener noreferrer">Terms<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a></span></footer>
 </body>
 </html>
