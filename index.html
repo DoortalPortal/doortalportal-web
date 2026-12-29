@@ -353,18 +353,40 @@ a:focus-visible { outline-color: var(--gold); }
     .hero-collections { grid-template-columns: 1fr; }
 }
 </style>
+<style id="dp-standard-topbar">
+.dp-site-topbar{position:sticky;top:0;z-index:40;isolation:isolate;background:#0b1424;color:#f7e8c9;border-bottom:1px solid rgba(213,172,106,.25);font-family:"Jost","Segoe UI",sans-serif;box-sizing:border-box;margin:0;padding:0;width:100%}
+.dp-site-topbar .dp-top-inner{max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:56px;box-sizing:border-box}
+.dp-site-topbar .dp-top-brand{font:700 1.55rem/1.1 "Cormorant Garamond",Georgia,serif;color:#f7e8c9;text-decoration:none;white-space:nowrap}
+.dp-site-topbar .dp-top-links,.dp-site-topbar .dp-top-mobile nav{display:flex;align-items:center;gap:clamp(12px,1.55vw,22px);margin:0;padding:0;font:500 .84rem/1.5 "Jost","Segoe UI",sans-serif;letter-spacing:0}
+.dp-site-topbar nav a{display:block;color:#c5d1e5;text-decoration:none;white-space:nowrap;background:none;border:0;padding:0;border-radius:0;font:inherit}
+.dp-site-topbar nav a:hover,.dp-site-topbar nav a[aria-current="page"]{color:#f7e8c9}.dp-site-topbar a:focus-visible,.dp-site-topbar summary:focus-visible{outline:2px solid #d5ac6a;outline-offset:4px}
+.dp-site-topbar .dp-top-mobile{display:none;position:relative;margin-left:auto}.dp-site-topbar summary{cursor:pointer;list-style:none;border:1px solid #d5ac6a;border-radius:999px;padding:7px 14px;color:#f7e8c9;font:500 .9rem "Jost","Segoe UI",sans-serif}.dp-site-topbar summary::-webkit-details-marker{display:none}
+.dp-site-topbar .dp-top-mobile nav{position:absolute;right:0;top:calc(100% + 12px);display:flex;flex-direction:column;align-items:stretch;background:#0b1424;border:1px solid #d5ac6a;border-radius:12px;padding:10px;width:min(250px,82vw);max-height:70vh;overflow:auto;box-shadow:0 12px 30px #0008}.dp-site-topbar .dp-top-mobile nav a{padding:8px 10px}
+@media(max-width:760px){.dp-site-topbar .dp-top-links{display:none}.dp-site-topbar .dp-top-mobile{display:block}.dp-site-topbar .dp-top-inner{padding-inline:16px;gap:12px}}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="DoortalPortal home">DoortalPortal</a>
-    <nav aria-label="Main navigation">
+  <header class="dp-site-topbar">
+  <div class="dp-top-inner">
+    <a class="dp-top-brand" href="./" aria-label="DoortalPortal home">DoortalPortal</a>
+    <nav class="dp-top-links" aria-label="Main navigation">
     <a href="/">Home</a>
     <a href="/somedortals/">Somedortals</a>
     <a href="/knockortals/">Knockortals</a>
     <a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">DoorQuests<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
 </nav>
-  </header>
+    <details class="dp-top-mobile">
+      <summary>Explore &#9662;</summary>
+      <nav aria-label="Mobile exploration">
+    <a href="/">Home</a>
+    <a href="/somedortals/">Somedortals</a>
+    <a href="/knockortals/">Knockortals</a>
+    <a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">DoorQuests<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+</nav>
+    </details>
+  </div>
+</header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
     <div class="hero-content">
