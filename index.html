@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071326">
+  <meta name="description" content="DoortalPortal is the world of possibilities: imagined worlds and creative concepts from the DoorQuests universe. Created by The Axiom Continuum.">
+  <title>DoortalPortal | The World of Possibilities</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --night: #071326;
+      --deep: #0b1930;
+      --ink: #f4eee1;
+      --muted: #c4cddd;
+      --gold: #f0ce87;
+      --line: rgba(240, 206, 135, .25);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--night); color: var(--ink); }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #ffe6ac; outline-offset: 5px; border-radius: 3px; }
+    .skip { position: absolute; top: 10px; left: 12px; z-index: 20; padding: 12px 20px; background: var(--night); color: white; transform: translateY(-180%); }
+    .skip:focus { transform: none; }
+    .topbar {
+      padding: 18px clamp(20px, 5vw, 76px);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px;
+      border-bottom: 1px solid var(--line);
+      background: #081326;
+    }
+    .brand { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.3rem, 2.25vw, 1.75rem); font-weight: 700; letter-spacing: -.035em; color: var(--gold); text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px clamp(16px, 3vw, 36px); }
+    nav a { font-size: .94rem; font-weight: 550; color: var(--muted); text-decoration: none; padding: 5px 0; }
+    nav a:hover, footer a:hover { color: var(--gold); }
+    .hero {
+      min-height: clamp(650px, 87svh, 1050px);
+      position: relative;
+      display: grid;
+      place-items: center;
+      padding: 70px 24px 84px;
+      isolation: isolate;
+      text-align: center;
+      background: var(--night) url("assets/doortalportal-hero.jpg") center / cover no-repeat;
+    }
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(0deg, #071326 0%, rgba(7,19,38,.05) 22%, rgba(7,19,38,.03) 70%, rgba(7,19,38,.18) 100%),
+        radial-gradient(ellipse at center, rgba(3,11,24,.74) 0%, rgba(3,11,24,.35) 37%, transparent 70%);
+    }
+    .hero-content { max-width: min(760px, 100%); }
+    .ornament { margin: 0 auto 25px; display: flex; align-items: center; justify-content: center; gap: 14px; color: var(--gold); font-size: 35px; }
+    .ornament::before, .ornament::after { content: ""; width: clamp(50px, 12vw, 160px); height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+    .ornament::after { transform: rotate(180deg); }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.08; }
+    h1 { color: #f7d994; font-size: clamp(2.8rem, 6.4vw, 6.1rem); margin: 0; letter-spacing: -.055em; text-shadow: 0 3px 28px #000, 0 0 24px #b7844255; }
+    .subtitle { color: #f8ebce; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.45rem, 3vw, 2.7rem); margin: 16px 0 10px; line-height: 1.2; text-shadow: 0 2px 20px #000; }
+    .tagline { color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.05rem, 2vw, 1.5rem); line-height: 1.45; font-style: italic; margin: 0; }
+    .hero-actions { margin-top: 34px; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 49px; padding: 12px 23px; border-radius: 5px; text-decoration: none; font-size: .95rem; font-weight: 650; border: 1px solid var(--gold); }
+    .button.primary { background: var(--gold); color: #142034; }
+    .button.secondary { background: #081326b8; color: #f6e6c2; }
+    .button.primary:hover { background: #ffe4aa; }
+    .button.secondary:hover { background: #142642; }
+    .creator { margin: 28px 0 0; color: #d9e0ec; font-size: .85rem; letter-spacing: .035em; }
+    .mission { max-width: 1050px; margin: 0 auto; padding: 76px 24px 84px; text-align: center; scroll-margin-top: 15px; }
+    .mission h2 { color: var(--gold); font-size: clamp(1.9rem, 4vw, 3rem); margin: 0 0 20px; }
+    .mission > p { max-width: 700px; color: var(--muted); font-size: 1.08rem; line-height: 1.75; margin: 0 auto 34px; }
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; text-align: left; }
+    .panel { padding: clamp(24px, 4vw, 38px); background: linear-gradient(135deg, #14243d, #0b172b); border: 1px solid var(--line); border-radius: 10px; }
+    .panel h3 { font-family: Georgia, "Times New Roman", serif; font-size: 1.75rem; margin: 0 0 12px; color: #f4d99d; font-weight: normal; }
+    .panel p { font-size: 1rem; line-height: 1.65; color: var(--muted); margin: 0; }
+    .panel a { display: inline-block; color: var(--gold); margin-top: 18px; text-underline-offset: 4px; }
+    .doctrine { margin: 32px auto 0; padding-top: 26px; border-top: 1px solid var(--line); color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.15rem, 2.5vw, 1.4rem); line-height: 1.6; }
+    footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 24px; padding: 24px clamp(20px, 5vw, 76px); border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    footer p { margin: 0; }
+    footer a { color: var(--gold); text-underline-offset: 4px; overflow-wrap: anywhere; }
+    @media (max-width: 650px) {
+      .topbar { padding: 14px 20px; gap: 8px 22px; }
+      nav { gap: 8px 19px; }
+      nav a { font-size: .9rem; }
+      .hero { min-height: 650px; padding: 155px 18px 74px; background-size: auto 100%; background-position: center; }
+      .hero::before { background: linear-gradient(0deg, #071326 0%, rgba(7,19,38,.64) 16%, rgba(7,19,38,.14) 100%), radial-gradient(ellipse at center, #071326e0 0%, #07132660 68%, transparent 100%); }
+      h1 { font-size: clamp(2.5rem, 10vw, 4rem); }
+      .hero-actions { flex-direction: column; align-items: center; }
+      .button { width: min(100%, 265px); }
+      .mission { padding: 54px 20px 60px; }
+      .pair { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="DoortalPortal home">DoortalPortal</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="https://doorquests.com/">DoorQuests</a>
+      <a href="mailto:contact@doortalportal.com">Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="ornament" aria-hidden="true">✧</div>
+        <h1 id="hero-title">DoortalPortal</h1>
+        <p class="subtitle">The World of Possibilities</p>
+        <p class="tagline">Where Imagination Awaits Discovery.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#about">Discover the vision</a>
+          <a class="button secondary" href="https://doorquests.com/">Play at DoorQuests <span aria-hidden="true">&nbsp;↗</span></a>
+        </div>
+        <p class="creator">Created by The Axiom Continuum</p>
+      </div>
+    </section>
+    <section id="about" class="mission" aria-labelledby="mission-title">
+      <h2 id="mission-title">Two worlds. One imagination.</h2>
+      <p>DoortalPortal is the home of imagined worlds, proposed experiences, and creative concepts from the universe of DoorQuests. Every possibility is an invitation to imagine, not a promise of future development. Both websites are free to explore.</p>
+      <div class="pair">
+        <article class="panel">
+          <h3>DoortalPortal</h3>
+          <p>The home of future ideas, exploratory concepts and creative possibilities.</p>
+        </article>
+        <article class="panel">
+          <h3>DoorQuests</h3>
+          <p>Completed, playable adventures, mysteries, challenges and games await discovery.</p>
+          <a href="https://doorquests.com/">Explore the world of experiences <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <p class="doctrine">DoorQuests celebrates accomplishments, not promises.<br>DoortalPortal preserves imagination without obligation.</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 DoortalPortal. Created by The Axiom Continuum.</p>
+    <a href="mailto:contact@doortalportal.com">contact@doortalportal.com</a>
+  </footer>
+</body>
+</html>
