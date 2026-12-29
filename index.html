@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071326">
+  <meta name="theme-color" content="#071224">
   <meta name="description" content="DoortalPortal is the world of possibilities: imagined worlds and creative concepts from the DoorQuests universe. Created by The Axiom Continuum.">
   <link rel="icon" type="image/svg+xml" href="assets/doorquests-icon.svg">
   <link rel="canonical" href="https://doortalportal.com/">
@@ -209,6 +209,150 @@
     border:0;
 }
 </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Jost:wght@400;500;600&amp;display=swap">
+<style id="dp-shared-visual-identity">
+:root {
+    --night: #071224;
+    --deep: #142D56;
+    --gold: #D5AC6A;
+    --ink: #F7E8C9;
+    --muted: #9FB0CF;
+    --line: rgba(213,172,106,.34);
+    --display: "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif;
+    --ui: "Jost", "Futura", "Avenir Next", "Segoe UI", sans-serif;
+    font-family: var(--ui);
+}
+body {
+    font-family: var(--ui);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+}
+h1, h2, h3, .brand, .gateway h3, .panel h3,
+.subtitle, .tagline, .creator, .doctrine {
+    font-family: var(--display);
+}
+h1, h2, h3 { font-weight: 700; }
+.topbar { background: #0b1424; }
+.brand { color: var(--ink); font-weight: 700; letter-spacing: .01em; }
+nav a { font-family: var(--ui); font-weight: 500; }
+.hero-content {
+    display: grid;
+    justify-items: center;
+    gap: clamp(10px, 1.4vw, 16px);
+    width: min(900px, 100%);
+    max-width: none;
+}
+.hero h1 {
+    font-size: clamp(2.8rem, 8vw, 7.1rem);
+    font-weight: 700;
+    letter-spacing: -.01em;
+    line-height: .95;
+    background: linear-gradient(180deg, #FFF8E6 0%, #F7E8C9 38%, #D5AC6A 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+    filter: drop-shadow(0 0 26px rgba(213,172,106,.35))
+            drop-shadow(0 4px 18px rgba(0,0,0,.7));
+}
+.hero .subtitle {
+    color: var(--ink);
+    font-size: clamp(1.7rem, 3.5vw, 2.8rem);
+    font-weight: 600;
+    margin: 0;
+}
+.hero .tagline {
+    font-size: clamp(1.35rem, 2.7vw, 2.15rem);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.22;
+    margin: 0;
+}
+.ornament {
+    width: min(420px, 78%);
+    gap: 10px;
+    font-size: 25px;
+    margin: 0;
+}
+.ornament::before, .ornament::after { flex: 1; width: auto; }
+.ornament-secondary { font-size: 19px; margin-top: 5px; }
+.hero-collections {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px 18px;
+    width: 100%;
+    max-width: 850px;
+    align-items: start;
+    text-align: center;
+}
+.hero-collections a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 44px;
+    padding: 6px 2px;
+    text-decoration: none;
+    text-shadow: 0 2px 8px #071224, 0 0 12px #071224;
+}
+.hero-collection-name {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+    line-height: 1.15;
+    color: var(--ink);
+}
+.hero-collection-description {
+    font-family: var(--ui);
+    font-size: .85rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #e1e5ef;
+}
+.hero-collections a:hover .hero-collection-name,
+.hero-collections a:focus-visible .hero-collection-name { color: var(--gold); }
+.hero-collections .hero-hall {
+    grid-column: 1 / -1;
+    justify-self: center;
+    padding-inline: 16px;
+}
+.hero-secondary-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 14px;
+    font-size: .9rem;
+    color: var(--muted);
+}
+.hero-secondary-links a { text-decoration: none; }
+.hero-secondary-links a:hover { color: var(--gold); }
+.creator {
+    color: var(--muted);
+    font-size: clamp(1rem, 1.4vw, 1.15rem);
+    letter-spacing: .02em;
+    text-shadow: 0 2px 10px rgba(0,0,0,.8);
+    margin: 5px 0 0;
+}
+.panel, .gateway, .knock-panel, .collection-grid a { background: rgba(12,26,52,.78); }
+.button.primary {
+    background: linear-gradient(180deg, #F0D29A, var(--gold));
+    color: var(--night);
+}
+a:focus-visible { outline-color: var(--gold); }
+@media (max-width: 700px) {
+    .hero { min-height: 0; padding: 65px 18px; background-size: cover; }
+    .hero h1 { font-size: clamp(2.4rem, 10vw, 4.75rem); }
+    .hero-collections { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .hero-collection-description { font-size: .8rem; }
+}
+@media (max-width: 360px) {
+    .hero-collections { grid-template-columns: 1fr; }
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -223,18 +367,58 @@
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-content">
-        <div class="ornament" aria-hidden="true">✧</div>
+    <div class="hero-content">
+        <div class="ornament" aria-hidden="true">&#10022;</div>
+
         <h1 id="hero-title">DoortalPortal</h1>
+
         <p class="subtitle">The World of Possibilities</p>
         <p class="tagline">Where Imagination Awaits Discovery.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#explore">Explore the possibilities</a>
-          <a class="button secondary" href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">Play at DoorQuests <span aria-hidden="true">&nbsp;↗</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a>
+
+        <div class="ornament ornament-secondary" aria-hidden="true">&#10022;</div>
+
+        <nav class="hero-collections" aria-label="Explore DoortalPortal collections">
+            <a href="/somedortals/" target="_blank" rel="noopener noreferrer">
+                <span class="hero-collection-name">Somedortals</span>
+                <span class="hero-collection-description">Some Doors for Someday</span>
+                <span class="dp-new-tab-sr"> (opens in a new tab)</span>
+            </a>
+
+            <a href="/timeortals/" target="_blank" rel="noopener noreferrer">
+                <span class="hero-collection-name">Timeortals</span>
+                <span class="hero-collection-description">Past, Present &amp; Future</span>
+                <span class="dp-new-tab-sr"> (opens in a new tab)</span>
+            </a>
+
+            <a href="/categortals/" target="_blank" rel="noopener noreferrer">
+                <span class="hero-collection-name">Categortals</span>
+                <span class="hero-collection-description">Worlds of Curiosity</span>
+                <span class="dp-new-tab-sr"> (opens in a new tab)</span>
+            </a>
+
+            <a href="/knockortals/">
+                <span class="hero-collection-name">Knockortals</span>
+                <span class="hero-collection-description">Suggest an Ortal</span>
+            </a>
+
+            <a class="hero-hall" href="/universortals/">
+                <span class="hero-collection-name">Hall of Possibilities</span>
+                <span class="hero-collection-description">Explore the Worlds of Imagination</span>
+            </a>
+        </nav>
+
+        <div class="hero-secondary-links">
+            <a href="#explore">Explore the possibilities</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">
+                Play at DoorQuests <span aria-hidden="true">&#8599;</span>
+                <span class="dp-new-tab-sr"> (opens in a new tab)</span>
+            </a>
         </div>
+
         <p class="creator">Created by The Axiom Continuum</p>
-      </div>
-    </section>
+    </div>
+</section>
     <section id="explore" class="explore" aria-labelledby="explore-title">
     <h2 id="explore-title">Explore the Possibilities</h2>
     <p class="explore-intro">
