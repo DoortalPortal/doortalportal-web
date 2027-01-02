@@ -397,6 +397,18 @@
 .dq-site-topbar .dq-top-mobile{display:none;position:relative;margin-left:auto}.dq-site-topbar summary{cursor:pointer;list-style:none;border:1px solid #d5ac6a;border-radius:999px;padding:7px 14px;color:#f7e8c9;font:500 .9rem "Jost","Segoe UI",sans-serif}.dq-site-topbar summary::-webkit-details-marker{display:none}
 .dq-site-topbar .dq-top-mobile nav{position:absolute;right:0;top:calc(100% + 12px);display:flex;flex-direction:column;align-items:stretch;background:#0b1424;border:1px solid #d5ac6a;border-radius:12px;padding:10px;width:min(250px,82vw);max-height:70vh;overflow:auto;box-shadow:0 12px 30px #0008}.dq-site-topbar .dq-top-mobile nav a{padding:8px 10px}
 @media(max-width:760px){.dq-site-topbar .dq-top-links{display:none}.dq-site-topbar .dq-top-mobile{display:block}.dq-site-topbar .dq-top-inner{padding-inline:16px;gap:12px}}
+
+/* Keep the introduction visible without opening the mobile navigation. */
+.dq-site-topbar .dq-mobile-start{display:none}
+@media(max-width:760px){
+  .dq-site-topbar .dq-mobile-start{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;color:#f7e8c9;font:500 .84rem/1.2 "Jost","Segoe UI",sans-serif;white-space:nowrap;text-decoration:underline;text-underline-offset:5px}
+  .dq-site-topbar .dq-top-mobile{margin-left:0;flex-shrink:0}
+}
+@media(max-width:400px){
+  .dq-site-topbar .dq-top-inner{padding-inline:10px;gap:8px}
+  .dq-site-topbar .dq-top-brand{font-size:1.35rem}
+  .dq-site-topbar .dq-top-mobile summary{padding:7px 10px;font-size:.83rem}
+}
 </style>
 <style id="dq-topbar-local-safeguards">@media(min-width:761px){.dq-site-topbar .dq-top-links{flex-wrap:wrap;justify-content:flex-end;row-gap:4px}}</style>
 <style id="dp-link-behavior">
@@ -419,7 +431,7 @@
 </style>
 </head>
 <body>
-  <header class="dq-site-topbar"><div class="dq-top-inner"><a class="dq-top-brand" href="/" aria-label="DoortalPortal home">DoortalPortal</a><nav class="dq-top-links" aria-label="Main navigation"><a href="/">Home</a><a href="/somedortals/">Somedortals</a><a href="/knockortals/">Knockortals</a><a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">DoorQuests<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a></nav><details class="dq-top-mobile"><summary>Explore ▾</summary><nav aria-label="Mobile exploration"><a href="/">Home</a><a href="/somedortals/">Somedortals</a><a href="/knockortals/">Knockortals</a><a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">DoorQuests<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a></nav></details></div></header>
+  <header class="dq-site-topbar"><div class="dq-top-inner"><a class="dq-top-brand" href="/" aria-label="DoortalPortal home">DoortalPortal</a><nav class="dq-top-links" aria-label="Main navigation"><a href="/">Home</a><a href="/starthere/">Start Here</a><a href="/somedortals/">Somedortals</a><a href="/knockortals/">Knockortals</a><a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">DoorQuests<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a></nav><a class="dq-mobile-start" href="/starthere/">Start Here</a><details class="dq-top-mobile"><summary>Explore ▾</summary><nav aria-label="Mobile exploration"><a href="/">Home</a><a href="/starthere/">Start Here</a><a href="/somedortals/">Somedortals</a><a href="/knockortals/">Knockortals</a><a href="https://doorquests.com/" target="_blank" rel="noopener noreferrer">DoorQuests<span class="dp-new-tab-icon" aria-hidden="true">&#8599;</span><span class="dp-new-tab-sr"> (opens in a new tab)</span></a></nav></details></div></header>
 
   <main>
     <section class="hero">
